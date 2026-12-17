@@ -1,0 +1,15 @@
+{
+ "mission": "cross-check",
+ "unit": "inter-6ad34324158d1d6998f385c8a42e507ecdf91f155719f82c7522c91fe78c2345",
+ "conclusion": "garder-distinct",
+ "text": "Oui, ce sont deux demandes distinctes, instruites selon la même procédure. D. 3131-7 permet, en cas de surcroît d'activité et sans accord collectif, de réduire le repos quotidien de onze heures « dans les conditions définies aux articles D. 3121-5 à D. 3121-7 ». D. 3121-5 organise la demande de dépassement de la durée quotidienne maximale de dix heures : demande motivée de l'employeur, avis du CSE, décision de l'inspecteur dans les quinze jours. Le renvoi importe la procédure (et les recours de D. 3121-6 et D. 3121-7, hors lot), non l'objet : l'autorisation de dépasser dix heures de travail n'emporte pas autorisation de réduire le repos, et inversement. Les deux dérogations peuvent coexister en fait (une journée allongée raccourcit souvent le repos), mais l'employeur doit viser chacune dans sa demande, éventuellement dans un même courrier, et l'inspecteur statue sur chacune. Une précision « la demande précise la durée de repos envisagée » éviterait le doute. Les articles restent distincts.",
+ "sources": [
+  {"article_id": "LEGIARTI000033510039", "analysis": "D3131-7 : réduction du repos, renvoi."},
+  {"article_id": "LEGIARTI000036483289", "analysis": "D3121-5 : dépassement de durée, procédure."}
+ ],
+ "cases": [
+  {"kind": "nominal", "article_ids": ["LEGIARTI000033510039", "LEGIARTI000036483289"], "facts": "Employeur obtenant le dépassement à 12 h, repos réduit à 9 h.", "source_outcome": "Réduction non autorisée sans demande propre.", "draft_outcome": "Même solution."},
+  {"kind": "exception", "article_ids": ["LEGIARTI000033510039", "LEGIARTI000036483289"], "facts": "Demande unique visant les deux dérogations.", "source_outcome": "Recevable, décision sur chacune.", "draft_outcome": "Même solution."},
+  {"kind": "limite", "article_ids": ["LEGIARTI000033510039"], "facts": "Accord collectif prévoyant la réduction.", "source_outcome": "D3131-7 inapplicable.", "draft_outcome": "Même solution."}
+ ]
+}
